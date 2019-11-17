@@ -15,4 +15,4 @@ In Summer of 2019, Maddie Brower and Nathan Moore focused on reorganizing the ex
 In Fall 2019, the core focus was to integrate Autoware localization, integrate machine learning applications from a machine learning team, integrate with new golf cart electronics, improve navigation code (e.g. Simplified calculations and launch files, improved node communication, better navigation planning, etc), and to implement basic obstacle avoidance.
 
 ## Table of Contents
-*  [Setup](Autoware Setup)
+*  [Autoware Setup](Setup)
