@@ -33,13 +33,13 @@ Currently the packages are:
 ### Non-Code Packages
 There are many other packages involved in the cart code. However they are largely non-navigation based and/or non-code based. These packages are as follows.
 
--**cart_control**: A package containing various launch files which allow us to quickly and easily run many different configurations of the cart code. For example it allows us to run the cart with no GPS or allows us to run it without any simulations, etc.
+- **cart_control**: A package containing various launch files which allow us to quickly and easily run many different configurations of the cart code. For example it allows us to run the cart with no GPS or allows us to run it without any simulations, etc.
 
--**cart_simulator**: Provides many different resources for having the cart be simulated accurately. Contains robot model descriptions that attempt to as accurately as possible model the cart from real life in the simulation environment.
+- **cart_simulator**: Provides many different resources for having the cart be simulated accurately. Contains robot model descriptions that attempt to as accurately as possible model the cart from real life in the simulation environment.
 
--**cart_util**: Contains several utilities such as scripts for automating setup of certain tedious tools or testing scripts for testing individual hardware or software components.
+- **cart_util**: Contains several utilities such as scripts for automating setup of certain tedious tools or testing scripts for testing individual hardware or software components.
 
--**golf_cart**: Contains 3D golf cart models that give a more realistic view of the cart in simulation.
+- **golf_cart**: Contains 3D golf cart models that give a more realistic view/representation of the cart in simulation.
 
--**navigation_msgs**: Contains many of our custom messages that our nodes use to communicate with each other. For example there is a message that can contain a list of obstacles and their positions. Because an existing message does not exist for the application or is bloated it was often best to create our own custom messages that ferried various data between nodes.
+- **navigation_msgs**: Contains many of our custom messages that our nodes use to communicate with each other. For example there is a message that can contain a list of obstacles and their positions. Because an existing message does not exist for the application or is bloated it was often best to create our own custom messages that ferried various data between nodes.
 
