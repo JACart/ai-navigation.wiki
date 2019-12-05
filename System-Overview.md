@@ -31,7 +31,7 @@ Currently the packages are:
 	 - **transformations**: Provides many useful transformation functions.
 ****
 ### Non-Code Packages
-There are many other packages involved in the cart code. However they are largely non-navigation based and/or non-code based. These packages are as follows.
+There are many other packages involved in the cart code. However they are largely non-code based. These packages are as follows.
 
 - **cart_control**: A package containing various launch files which allow us to quickly and easily run many different configurations of the cart code. For example it allows us to run the cart with no GPS or allows us to run it without any simulations, etc.
 
