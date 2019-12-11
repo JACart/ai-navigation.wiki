@@ -10,9 +10,9 @@ Speech Recognition is run through a node called speech_recognition_core.py in th
 - (Just google how to install openpose for python 2.7 and it should help). 
 
 ## Pip Installables
-pip2.7 install --user pyaudio
-pip2.7 install --user wave
-pip2.7 install --user SpeechRecognition
-pip2.7 install --user python-vlc
-pip2.7 install --user gtts
+- pip2.7 install --user pyaudio
+- pip2.7 install --user wave
+- pip2.7 install --user SpeechRecognition
+- pip2.7 install --user python-vlc
+- pip2.7 install --user gtts
 
