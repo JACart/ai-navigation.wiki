@@ -8,8 +8,8 @@
 - (Just google how to install openpose for python 2.7 and it should help). 
 ## Pip Installables
 - pip2.7 install --user 
--- python-vlc
--- scikit-learn
+  - python-vlc
+  - scikit-learn
 ## Launching Pose Tracking
 - This node is much more complicated in terms of its launching and configuration so please make sure to read carefully and have all required devices connected
 ### Configuration
