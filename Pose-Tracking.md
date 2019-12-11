@@ -10,6 +10,10 @@
 - pip2.7 install --user 
   - python-vlc
   - scikit-learn
+## Other
+- cv2
+- json
+- pickle
 ## Launching Pose Tracking
 - This node is much more complicated in terms of its launching and configuration so please make sure to read carefully and have all required devices connected
 ### Configuration
