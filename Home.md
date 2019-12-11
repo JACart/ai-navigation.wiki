@@ -17,3 +17,4 @@ In Fall 2019, the core focus was to integrate Autoware localization, integrate m
 ## Table of Contents
 *  [System Overview](System-Overview)
 *  [Autoware Setup](Autoware-Setup)
+*  [Speech Recognition](Speech-Recognition)
