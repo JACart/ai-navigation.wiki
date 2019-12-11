@@ -20,3 +20,5 @@
    - obstacle_detection [default = true] (if true the obstacle_detection will launch)
    - visualize_pose [default = false] (if true the stereo camera image stream will be displayed in a window while running)
    - use_sim_time [default = false] ()
+- Provide a 2D pose estimate for the cart in RVIZ to provide a starting point for localization for the cart
+- After receiving a request for a ride from the phone app the cart should find a path to the preset way point (assuming phone app request GPS stuff is still broken)
