@@ -1,7 +1,7 @@
 # Overview
 Speech Recognition is run through a node called speech_recognition_core.py in the cart_endpoints/scripts folder. It is in charge of listening to the microphone and translating what it hears into a string that is then either passed to networking for selecting a location or used to execute a variety of commands. THIS NODE REQUIRES AN INTERNET CONNECTION, as it uses google services to do its speech to text conversion.
 
-#Dependencies
+# Dependencies
 ## OpenPose
 (This will be updated when somebody has a chance to go through it and record steps in detail but here is a general guide) Follow the online guide for installing, make sure to install for python in general and specifically version 2.7 (the python version ROS uses) and for CUDA, you can set this while in the CMAKE GUI (just google how to install openpose for python 2.7). 
 
