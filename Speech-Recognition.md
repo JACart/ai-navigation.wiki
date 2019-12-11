@@ -16,3 +16,9 @@ Speech Recognition is run through a node called speech_recognition_core.py in th
 - pip2.7 install --user python-vlc
 - pip2.7 install --user gtts
 
+## Launching Speech Recognition
+- rosrun cart_endpoints speech_recognition_core.py
+- It will then be listening for you to say something, it uses the default microphone for the computer, typically any external microphone then if none available the internal microphone.
+- The keyword to activate commands is "Auto Cart" like how you say "hey google" or "alexa"
+- Current commands include "hello", "help", "emergency", "resume", "cancel", etc.
+
