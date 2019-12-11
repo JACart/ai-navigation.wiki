@@ -1,4 +1,8 @@
 # Overview
+-Pose Tracking has three distinct sections that are all exclusive. Only one would normally run at once. Without uncommenting some code this node will seemingly do nothing on its own as the initial_safety function will not run until told to over the /safety_constant topic by the client. 
+- The initial_safety function looks for the rider to get into the cart and remain safely seated for an amount of time. After which it informs the client that the rider is safely seated and begins its standard safety_analysis function
+- The safety_analysis function looks for if the passenger is safely in the cart or not, how well this function works or not is to be seen as it was untested during the final demo because do to its inconsistency it was not allowed to stop the cart
+- The passenger_exit function is designed to watch if the passenger exits the vehicle after reaching the destination. This function as a whole was crashing and also when not crashing would never say the passenger exited so it has been temporarily disabled and replaced with a simple timed wait.
 # Dependencies
 ## OpenPose
 - (This will be updated when somebody has a chance to go through it and record steps in detail but here is a general guide) 
