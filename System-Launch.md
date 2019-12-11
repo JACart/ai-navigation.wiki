@@ -1,4 +1,4 @@
-#Pre-Launch
+# Pre-Launch
 - Ensure all devices are connected including:
    - Arduino (USB)
    - Stereo Camera (USB)
@@ -9,7 +9,7 @@
 - Connect to the 3D Lidar using the velodyne_setup.sh file
 - Check that you are now connected to an Ethernet network (it doesn't provide you internet to be clear). If you dont connect after running that file restart the computer and try again, also make sure the 3D Lidar is on (has power)
 - Reconnect to the Wi-Fi
-#Launch
+# Launch
 - roslaunch cart_control navigation.launch
    - testing [default = true] (if true cart_endpoints will launch)
    - lidar [default = true] (if true the lidar drivers will launch)
