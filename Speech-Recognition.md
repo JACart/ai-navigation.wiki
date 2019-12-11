@@ -3,11 +3,12 @@ Speech Recognition is run through a node called speech_recognition_core.py in th
 
 # Dependencies
 ## Pip Installables
-- pip2.7 install --user pyaudio
-- pip2.7 install --user wave
-- pip2.7 install --user SpeechRecognition
-- pip2.7 install --user python-vlc
-- pip2.7 install --user gtts
+- pip2.7 install --user 
+  - pyaudio
+  - wave
+  - SpeechRecognition
+  - python-vlc
+  - gtts
 
 ## Launching Speech Recognition
 - rosrun cart_endpoints speech_recognition_core.py
