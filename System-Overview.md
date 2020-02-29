@@ -25,11 +25,11 @@ Currently the packages are:
  - **cart_planning**  - A package that contains nodes that run the core of the planning and navigation code.
 
 	  **Nodes in cart_planning**:
-	 - **bus_route_nav**: A planner that makes the cart go in a bus-like loop around the X-Labs parking lot. It can receive destination requests and plan a path to the destination.
+	 - **bus_route_nav**: A planner that makes the cart go in a bus-like loop around the X-Labs parking lot. It can receive destination requests and plan a path to the destination. No longer in use and is being replaced by the more flexible global_planner node.
 	 - **mind**: The center/brain of the core navigation code. It processes the current state of the cart and makes decisions on whether or not to stop the cart. It also does many of the navigation calculations itself. **It is recommended this be changed in the future**
 	 - **add_local_points**: Adds a series of waypoints that determine where the cart can navigate, the bus_route_nav actually creates a shortest path based on those waypoints.
 	 - **cubic_spline_planner**: When given a series of points for the cart to navigate, these points can lead to very jagged turns, a cubic spline is essentially a curved line based on an original navigation line that helps smooth out the path, namely the turns.
-	 - **global_planner**: A prototype node that is no longer in use that ran Dijkstra to create a path along a series of waypoints. It remains as it may be useful in the future if we move away from the more hard coded nature of the navigation.
+	 - **global_planner**: A planner that loads a pre-created NetworkX GML Graph file representing a route/routes. It processes incoming destination requests against the graph and uses Dijkstra to find the shortest path to the requested location.
 	 - **local_planner**: A prototype planner that takes in heading data from the Pure Pursuit controller, and obstacles from the obstacle detector node. It uses this information to decide whether or not to stop for a potentially impeding obstacle. Because it is a local planner it is expected to be able to handle obstacle avoidance eventually.
 	 - **gps_util**: Node that converts GPS coordinates into local ROS XYZ coordinates the cart can understand in its coordinate frames.
 	 - **pure_pursuit**: Pure Pursuit controller, it creates a look ahead point along a cubic spline, and that look ahead point is always ahead of the cart and following the spline while the cart continuously tries to navigate to that look ahead point. Also provides many important navigation metrics such as velocity and heading required to get to the look ahead point.
