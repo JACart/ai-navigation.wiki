@@ -1,5 +1,5 @@
 # Dependencies
-There are several dependencies that need to be installed, a list of dependencies as well as the functionality the provide, and commands to install follows.
+There are several Python dependencies that need to be installed, a list of dependencies as well as the functionality the provide, and commands to install follows.
 
 * **bitstruct** - bitstruct allows us to pack control variables(speed, angle, etc) into a packed binary structure that can be sent to an Arduino.
 * **opencv2** - Python binding for OpenCV, OpenCV helps provide various computer vision tools.
