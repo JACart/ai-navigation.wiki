@@ -21,7 +21,7 @@ Spring 2020 focus is to iron out many bugs from the Fall 2019 session, make any 
 ## Table of Contents
 *  [System Overview](System-Overview)
 *  [System Launch](System-Launch)
+*  [System Setup](System-Setup)
 *  [Autoware Setup](Autoware-Setup)
 *  [Speech Recognition](Speech-Recognition)
 *  [Pose Tracking](Pose-Tracking)
-*  [System Setup](System-Setup)
