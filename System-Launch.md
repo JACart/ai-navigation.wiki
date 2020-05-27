@@ -22,3 +22,8 @@
    - use_sim_time [default = false] ()
 - Provide a 2D pose estimate for the cart in RVIZ to provide a starting point for localization for the cart
 - After receiving a request for a ride from the phone app the cart should find a path to the preset way point (assuming phone app request GPS stuff is still broken)
+
+# Prepared/Example Launches
+**General running of the entire system in the real world:**
+
+`roslaunch cart_control navigation.launch`
