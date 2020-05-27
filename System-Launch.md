@@ -24,6 +24,8 @@
 - After receiving a request for a ride from the phone app the cart should find a path to the preset way point (assuming phone app request GPS stuff is still broken)
 
 # Prepared/Example Launches
-**General running of the entire system in the real world:**
-
+**It is recommended the launch files are analyzed to help with understanding the launch parameters.**
+**General running of the entire system in the real world (arguments are setup to allow this by default):**
 `roslaunch cart_control navigation.launch`
+**There are several arguments, if you wanted to run in the Gazebo simulator, you would do:**
+`roslaunch cart_control navigation.launch lidar:=0 use_sim_time:=1`
