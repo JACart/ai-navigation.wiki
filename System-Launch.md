@@ -1,3 +1,4 @@
+# **This page needs to be redone once the launch files are rewritten for simplicity.**
 # Pre-Launch
 - Ensure all devices are connected including:
    - Arduino (USB)
