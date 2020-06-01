@@ -6,7 +6,7 @@
 
 *Fall 2019: Jeffrey Banghart, Nathan Chan, Tyree Mitchell, Maddie Brower*
 
-*Spring 2020: Tyree Mitchell, Maddie Brower, Joshua Griffin*
+*Spring/Summer 2020: Tyree Mitchell, Maddie Brower, Joshua Griffin*
 
 
 ## Contributions of each session
@@ -16,7 +16,7 @@ In Summer of 2019, Maddie Brower and Nathan Moore focused on reorganizing the ex
 
 In Fall 2019, the core focus was to integrate Autoware localization, integrate machine learning applications from a machine learning team, integrate with new golf cart electronics, improve navigation code (e.g. Simplified calculations and launch files, improved node communication, better navigation planning, etc), and to implement basic obstacle avoidance.
 
-Spring 2020 focus is to iron out many bugs from the Fall 2019 session, make any hardcoded systems flexible for a wider variety of situations and environments, implement more advanced solutions for things like planning, navigation, and obstacle avoidance.
+Spring/Summner 2020 focus is to iron out many bugs from the Fall 2019 session, make any hardcoded systems flexible for a wider variety of situations and environments, implement more advanced solutions for things like planning, navigation, and obstacle avoidance.
 
 ## Table of Contents
 *  [System Overview](System-Overview)
