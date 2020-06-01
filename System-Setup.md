@@ -13,6 +13,7 @@ There are several Python dependencies that need to be installed, a list of depen
 * **networkx** - Graph utility library used for self-driving maps.
 
 Command for installing all of these dependencies:
+
 `pip install bitstruct opencv-python numpy scikit-learn python-socketio pyaudio gTTs SpeechRecognition networkx`
 
 # Autoware
