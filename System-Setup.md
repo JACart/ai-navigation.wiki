@@ -14,7 +14,7 @@ There are several Python dependencies that need to be installed, a list of depen
 
 Command for installing all of these dependencies:
 
-> pip install bitstruct opencv-python numpy scikit-learn python-socketio pyaudio gTTs SpeechRecognition networkx 
+`pip install bitstruct opencv-python numpy scikit-learn python-socketio pyaudio gTTs SpeechRecognition networkx `
 
 # Autoware
 Autoware is an autonomous vehicle framework that provides autonomous driving functionality. It is used on this project purely for localization, and building pointcloud maps from bag files.
