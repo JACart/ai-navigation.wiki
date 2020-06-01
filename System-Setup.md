@@ -1,4 +1,13 @@
-# Dependencies
+# 1. ROS Setup
+If you are using a ROS machine/JMU machine, ROS Kinetic/Melodic may already be setup. However if that isn't the case, you will need to install it before moving forward:
+
+[ROS Install/Setup](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
+
+
+# 2. Obtain the repository
+Assuming you have a catkin workspace setup follow these instructions
+
+# 3. Dependencies
 There are several Python dependencies that need to be installed, a list of dependencies as well as the functionality the provide, and commands to install follows.
 
 * **bitstruct** - bitstruct allows us to pack control variables(speed, angle, etc) into a packed binary structure that can be sent to an Arduino.
@@ -16,15 +25,15 @@ Command for installing all of these dependencies:
 
 `pip install bitstruct opencv-python numpy scikit-learn python-socketio pyaudio gTTs SpeechRecognition networkx `
 
-# Autoware
+# 4. Autoware
 Autoware is an autonomous vehicle framework that provides autonomous driving functionality. It is used on this project purely for localization, and building pointcloud maps from bag files.
 Setup should be followed here: [Autoware Setup](Autoware-Setup)
 
-# Speech Recognition
+# 5. Speech Recognition
 The cart uses speech recognition to allow the passenger to interface with the vehicle through voice.
 Setup should be followed here: [Speech Recognition](Speech-Recognition)
 
-# Pose Tracking
+# 6. Pose Tracking
 The cart keeps track of its passenger to determine whether the passenger is in the cart or not, and safely if so.
 Setup should be followed here: [Pose Tracking](Pose-Tracking)
 
