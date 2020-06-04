@@ -1,3 +1,5 @@
+**This guide has yet to be tested on a clean laptop**
+
 # 1. ROS Setup
 If you are using a ROS machine/JMU machine, ROS Kinetic/Melodic may already be setup. However if that isn't the case, you will need to install it before moving forward:
 
