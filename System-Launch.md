@@ -30,3 +30,11 @@
 `roslaunch cart_control navigation.launch`
 **There are several arguments, if you wanted to run in the Gazebo simulator, you would do:**
 `roslaunch cart_control navigation.launch lidar:=0 use_sim_time:=1`
+
+# Having the Cart actually drive
+1. Once RViz and the Code are running, you should proceed to give a pose estimate through RViz of the orientation and positioning of the cart. 
+**You should be very careful about this if the localization is not proper you may get dangerous and unexpected behavior. In theory the cart_health_monitor node should be actively monitoring the localization to ensure good health. However do not rely on this to always be reliable. **
+
+2. A location needs to be given to the cart to go to, one possible way is to publish a point in RViz. A destination can also be given by publishing a Point message (`rostopic pub`) to the /destination_request topic. There is also the network functionality in which the Networking team's app can send a destination to the cart system(**The usability of this is unknown at the moment**).
+
+3. Once a destination has been requested the global_planner node will determine a route to take to get to the destination, the cart should start driving. Closely monitor RViz to ensure the cart is following the determined route correctly and the localization is correct.
