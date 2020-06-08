@@ -40,6 +40,7 @@ The tool will popup with instructions for use in the terminal window. However a 
 The next few are point modes, essentially when you publish a point in RViz what do you want the path_creation node to do. **These are for manually building or manipulating the map. It is possible to not have to use these. WARNING: It is recommended that you turn off auto-connect before manually doing anything to a graph.**
 
 Changing point mode, will override the currently selected point mode.
+
 3. **Add, on by default**, toggled by pressing `a` key will place a node  where you published an RViz  point in RViz.
 
 4. **Remove, off by default**, toggled by pressing `r` will select the node nearest to the published point in RViz and remove said node.
