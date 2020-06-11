@@ -1,4 +1,3 @@
-# **This page needs to be redone once the launch files are rewritten for simplicity.**
 # Pre-Launch
 **TODO Do section on adding and configuring devices for launch**
 
