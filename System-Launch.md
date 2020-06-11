@@ -38,7 +38,8 @@ Additional arguments for fine tuned running:
 **It is recommended the launch files are analyzed to help with understanding the launch parameters.**
 
 **General running of the entire system in the real world:**
-`roslaunch cart_control navigation.launch realtime:=1 endpoints:=1`
+`roslaunch cart_control navigation.launch realtime:=1 endpoints:=1 health:=1`
+**health:=1 is there to run the cart health monitor, if the cart health monitor ends up being pesky, just do without the argument.**
 
 **If you wanted to run in the Gazebo simulator, you would do:**
 `roslaunch cart_control navigation.launch simulator:=0`
