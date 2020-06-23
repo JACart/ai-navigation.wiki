@@ -1,4 +1,5 @@
 # Pre-Launch
+**This includes instructions for a total systems launch, not just the ROS components**
 
 **1.** Turn on the power inverter.
 
@@ -13,7 +14,6 @@
 - Connect to the 3D Lidar using the [velodyne_setup.sh](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/velodyne_setup.sh) file located in the ai-navigation root directory.
    - Once that is a go, to confirm you are receiving points from the LiDAR enter `roslaunch velodyne_pointcloud VLP16_points.launch`, then in a separate terminal/tab do `rostopic echo /velodyne_points` you should see point data appear in the terminal.
    - If no point data is showing or if the velodyne is getting timed out, go to your network settings and delete the wired profile, re-enable WI-FI then re-run the velodyne_setup script. If it continues to not work try a restart of the computer and running the script again.
- 
 - Reconnect to the Wi-Fi
     - This Wi-Fi network needs to be the same one as the networking team 
 - Connect the cart battery to the 5V regulator 
