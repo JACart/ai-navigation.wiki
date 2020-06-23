@@ -8,16 +8,16 @@
    - Frontal Camera (USB)
    - 2D Lidar (USB)
    - DAC for Microphone and Speaker (USB)
+   - Bose Soundlink (Bluetooth)
    - 3D Lidar (Ethernet Cable) : Make sure power is plugged into the velodyne board, and the ethernet cable from the board to the laptop.
 - Connect to the 3D Lidar using the [velodyne_setup.sh](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/velodyne_setup.sh) file located in the ai-navigation root directory.
    - Once that is a go, to confirm you are receiving points from the LiDAR enter `roslaunch velodyne_pointcloud VLP16_points.launch`, then in a separate terminal/tab do `rostopic echo /velodyne_points` you should see point data appear in the terminal.
    - If no point data is showing or if the velodyne is getting timed out, go to your network settings and delete the wired profile, re-enable WI-FI then re-run the velodyne_setup script. If it continues to not work try a restart of the computer and running the script again.
 - Reconnect to the Wi-Fi
 
-**3.** Configuring devices ** Note: not all devices need certain configuration TODO: Figure out an all encompassing bash script/param server combo to make this less cumbersome.**
+**3.** Configuring devices **Note: not all devices need certain configuration TODO: Figure out an all encompassing bash script/param server combo to make this less cumbersome.**
 
    - run [findArduinoUSB.sh](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/findArduionUSB.sh) inside of the root ai-navigation directory. This will show you the connected devices.
-
    - Stereo Camera (USB) : The stereo camera name will be "Leopard_ZED", there will be two as each one represents one camera of the stereo camera. Its device file name should be placed into [Line 25 of cart_endpoints/launch/hardware_interface.launch]
       - Note: this might work automatically. If you have launched the cart and see " Invalid 'video_stream_provider': " then you have picked the wrong one.
    **We need to try device names**
