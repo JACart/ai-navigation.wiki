@@ -6,7 +6,9 @@
 # **2. Collecting Data**
 The first step of setting up is collecting LiDAR and IMU data to build a map of the environment. Autoware is used to take this data form a Bag file and output a *.pcd file(pointcloud), which will act as your new map. To collect data, there is a mapping launch file which is located at **TODO**. Run the mapping launch file:
 
-`roslaunch **TODO** mapping.launch`
+`roslaunch cart_control mapping.launch NAMEARG`
+**- The only argument to this launch file is bagname and is the name of the bag file**
+- This bag file will be found in the .ros folder
 
 Once this is running ensure that LiDAR and IMU data are being output by doing:
 
@@ -14,15 +16,41 @@ Once this is running ensure that LiDAR and IMU data are being output by doing:
 
 `rostopic echo /imu_data_**TODO**`
 
-If data is indeed being output, you can start recording and driving the cart.
-In a separate terminal/tab start recording: `rosbag record -a`
 
 Once the bag starts recording you may drive, **careful to make sure you have plenty of free space (~20GB was used for mapping East Campus plus some of main campus)**.
 
-Once you're done recording it is safe to Ctrl+C the rosbag recording, the bag file will be saved to the directory the terminal is currently pointing to.
+Once you're done recording it is safe to Ctrl+C the rosbag recording, the bag file will be saved to the directory .ros.
 
 # **3. Building the Map from Bag Data**
-**TODO**
+1. Start up Autoware
+    - Change directories so that you are in the autoware/ros folder
+    - ./run
+2. Go to the simulator tab of autoware
+3. Hit ref, locate your bag file, and click open
+4. Press play and immediately press pause
+5. Go to the computing tab of autoware
+6. Depending on the size of your bag file follow below instructions:
+    - If you have a very large bag file click app next to approximate_ndt_mapping and move to step 7
+    - Else click app next to ndt_mapping
+        - To run mapping with the gpu select pcl_anh_gpu
+7. Select inverted IMU topic, click the dropdown and select /imu/data_raw
+8. Click close
+9. Click the checkbox next to ndt_mapping or approximate_ndt_mapping **choose the one you are using**
+10. Go back to the simulation tab
+11. Play the rest of the bag file
+**-To watch in rviz**
+    1. Click the rviz button in the bottom left corner
+    2. Open a config file
+        - The one you want is located autoware/ros/src/.config and is ndt_mapping.config
+12. Once the bag file is finished playing go back to the computing tab
+13. When no new output is being generated in the terminal
+14. Click app next to either ndt_mapping or approximate_ndt_mapping **depending on the one you are using**
+15. Click pcd output and close
+16. Uncheck the box next to either ndt_mapping or approximate_ndt_mapping
+17. A singular or multiple pcd files will be generated
+    - If approximate ndt mapping was used it will be stored in the .ros folder
+    - if ndt mapping was used it will be stored in the ros folder under autoware
+You can now shutdown autoware
 
 # **4. Building a Path**
 The map isn't enough to allow the cart to navigate, we need to translate the road network to a graph data structure. The global_planner node handles the graph data structure to determine a route to the destination. Fortunately a tool has been created to simplify the process, the path_creation node in the cart_planning package. This can be run doing:
