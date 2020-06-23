@@ -1,6 +1,6 @@
 
 # Autonomous-Navigation
-*Spring 2018: Zack Allen Nicholas Weiland Jordan Domsky Alex Martin*
+*Spring 2018: Zack Allen, Nicholas Weiland, Jordan Domsky, Alex Martin*
 
 *Summer 2019: Maddie Brower, Nathan Moore*
 
