@@ -28,3 +28,4 @@ Spring/Summner 2020 focus is to iron out many bugs from the Fall 2019 session, m
 *  [Setup System for new environments](Setting-Up-a-New-Driving-Environment)
    *  Collecting Data
    *  Map Building
+   *  Path Building
