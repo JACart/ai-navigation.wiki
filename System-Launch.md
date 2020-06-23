@@ -1,16 +1,27 @@
 # Pre-Launch
-**TODO Do section on adding and configuring devices for launch**
 
-- Ensure all devices are connected including:
+**1.** Turn on the power inverter.
+
+**2.** Ensure all devices are connected(**plug-in order does not matter**) including:
    - Arduino (USB)
    - Stereo Camera (USB)
    - Frontal Camera (USB)
    - 2D Lidar (USB)
    - DAC for Microphone and Speaker (USB)
-   - 3D Lidar (Ethernet Cable)
-- Connect to the 3D Lidar using the velodyne_setup.sh file
-- Check that you are now connected to an Ethernet network (it doesn't provide you internet to be clear). If you dont connect after running that file restart the computer and try again, also make sure the 3D Lidar is on (has power)
+   - 3D Lidar (Ethernet Cable) : Make sure power is plugged into the velodyne board, and the ethernet cable from the board to the laptop.
+- Connect to the 3D Lidar using the [velodyne_setup.sh](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/velodyne_setup.sh) file located in the ai-navigation root directory.
+   - Once that is a go, to confirm you are receiving points from the LiDAR enter `roslaunch velodyne_pointcloud VLP16_points.launch`, then in a separate terminal/tab do `rostopic echo /velodyne_points` you should see point data appear in the terminal.
+   - If no point data is showing or if the velodyne is getting timed out, go to your network settings and delete the wired profile, re-enable WI-FI then re-run the velodyne_setup script. If it continues to not work try a restart of the computer and running the script again.
 - Reconnect to the Wi-Fi
+
+**3.** Configuring system to recognize devices **TODO: Figure out an all encompassing bash script/param server combo to make this less cumbersome.**
+
+Before doing any changing of launch or code files, first the corresponding name and device file must be discovered. To do so run [findArduinoUSB.sh](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/findArduionUSB.sh) inside of the root ai-navigation directory. This will show you the connected devices.
+
+   - Stereo Camera (USB) : The stereo camera name will be "Leopard_ZED", there will be two as each one represents one camera of the stereo camera. Only one is needed preferably the right on which its device file name should be placed into [Line 25 of cart_endpoints/launch/hardware_interface.launch](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/cart_endpoints/launch/hardware_interface.launch#L25)
+   - Frontal Camera (USB) : The camera used to send front facing cart footage to networking is labeled "Sonix_Technology...." there are four duplicates and one of those will work. Changing of the index on Line 8 of [cart_endpoints/scripts/network_camera.py](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/cart_endpoints/scripts/network_camera.py#L8) will change the camera being used as the front camera. **We need to try device names**
+   - 2D Lidar (USB) : The 2D LiDAR is ran and doesn't require much configuration, however it may need permission for reading and writing. You should be able to pull it's device filename from the findArduinoUSB.sh file, once you've found it(**TODO Get its name**) do `sudo chmod 666 /dev/ttyUSB**NUMBERHERE**`
+   - DAC for Microphone and Speaker (USB) : **Unsure, complicated needs testing**
 # Launch
 **1.** Run the system code using **(Note the arguments below)**: `roslaunch cart_control navigation.launch *SOMEARGS*`
 
