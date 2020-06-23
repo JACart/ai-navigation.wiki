@@ -26,3 +26,5 @@ Spring/Summner 2020 focus is to iron out many bugs from the Fall 2019 session, m
    *  [Pose Tracking](Pose-Tracking)
 *  [System Launch](System-Launch)
 *  [Setup System for new environments](Setting-Up-a-New-Driving-Environment)
+   *  [Collecting Data](Collecting Data)
+   *  [Map Building](Building the Map from Bag Data)
