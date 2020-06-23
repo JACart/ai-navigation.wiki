@@ -17,7 +17,7 @@
 - Reconnect to the Wi-Fi
     - This Wi-Fi network needs to be the same one as the networking team 
 - Connect the cart battery to the 5V regulator 
-- Connect the power cable and HDMI cable to the interface display
+- Connect the power cable, HDMI cable, and data cable for the touch to the interface display
     - Turn the display on
 - Turn Raspberry Pi on
     - If it doesnt turn on double check that it is connected to power
