@@ -38,7 +38,7 @@ Once you're done recording it is safe to Ctrl+C the rosbag recording, the bag fi
 9. Click the checkbox next to ndt_mapping or approximate_ndt_mapping **choose the one you are using**
 10. Go back to the simulation tab
 11. Play the rest of the bag file
-    -To watch in rviz
+    - To watch in rviz
         1. Click the rviz button in the bottom right corner
         2. Open a config file
             - The one you want is located autoware/ros/src/.config and is ndt_mapping.config
