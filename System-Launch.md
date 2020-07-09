@@ -40,7 +40,7 @@
    - 2D Lidar (USB) : The 2D LiDAR is ran and doesn't require much configuration, however it may need permission for reading and writing. You should be able to pull it's device filename from the findArduinoUSB.sh file, once you've found it(**TODO Get its name**) do `sudo chmod 666 /dev/ttyUSB**NUMBERHERE**`
   
 # Launch
-**1.** Run the system code using **(Note the arguments below)**: `roslaunch cart_control navigation.launch *SOMEARGS*`
+**1.** Run the system code using **(Note the arguments below)**: `roslaunch cart_control navigation.launch
 
 There are three arguments that can be used for simple launching:
    - **realtime [default = true]**-Runs the system in a state of readiness for real-world function. Note if being used for real-world testing the argument endpoints must be turned on as well.
