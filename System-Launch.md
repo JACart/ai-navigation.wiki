@@ -38,8 +38,14 @@
       - Note: this might work automatically. If you have launched the cart and see " Invalid 'video_stream_provider': " then you have picked the wrong one.
    **We need to try device names**
    - 2D Lidar (USB) : The 2D LiDAR is ran and doesn't require much configuration, however it may need permission for reading and writing. You should be able to pull it's device filename from the findArduinoUSB.sh file, once you've found it(**TODO Get its name**) do `sudo chmod 666 /dev/ttyUSB**NUMBERHERE**`
-  
-# Launch
+ 
+
+# General Launching
+If you simply want to run the cart in the real world, with no care for parameters. There is a bash file that exists for such purpose. This bash file can be found in the root directory of ai-navigation it is called "run.sh". Link to location: [Here](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/run.sh) You can disregard step 1 of the "Fine-tuned Parameter Launching" below and continue with step 2.
+
+
+# Fine-tuned Parameter Launching
+
 **1.** Run the system code using **(Note the arguments below)**: `roslaunch cart_control navigation.launch
 
 There are three arguments that can be used for simple launching:
@@ -58,7 +64,7 @@ Additional arguments for fine tuned running:
 
 **2.** Once RViz and the Code are running, you should proceed to give a pose estimate through RViz of the orientation and positioning of the cart. **You should be very careful about this if the localization is not proper you may get dangerous and unexpected behavior. In theory the cart_health_monitor node should be actively monitoring the localization to ensure good health. However do not rely on this to always be reliable. **
 
-**3.** A location needs to be given to the cart to go to, one possible way is to publish a point in RViz. A destination can also be given by publishing a Point message (`rostopic pub`) to the /destination_request topic. There is also the network functionality in which the Networking team's app can send a destination to the cart system(**The usability of this is unknown at the moment**).
+**3.** A location needs to be given to the cart to go to, one possible way is to publish a point in RViz. A destination can also be given by publishing a Point message (`rostopic pub`) to the /destination_request topic. There is also the network functionality in which the Networking team's app can send a destination to the cart system. This is published under the /gps_request topic with a LatLong message.
 
 **4.** Once a destination has been requested the global_planner node will determine a route to take to get to the destination, the cart should start driving. Closely monitor RViz to ensure the cart is following the determined route correctly and the localization is correct.
 
@@ -66,6 +72,8 @@ Additional arguments for fine tuned running:
 **It is recommended the launch files are analyzed to help with understanding the launch parameters.**
 
 **General running of the entire system in the real world:**
+- Use run.sh in the root directory of 'ai-navigation'
+**OR**
 - `roslaunch cart_control navigation.launch health:=1`
    - **`health:=1` is there to run the cart health monitor, if the cart health monitor ends up being pesky, just do without the argument.**
 
