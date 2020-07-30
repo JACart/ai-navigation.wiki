@@ -55,7 +55,7 @@ You can now shutdown autoware
 # **4. Building a Path**
 The map isn't enough to allow the cart to navigate, we need to translate the road network to a graph data structure. The global_planner node handles the graph data structure to determine a route to the destination. Fortunately a tool has been created to simplify the process, the path_creation node in the cart_planning package. This can be run doing:
 
-`rosrun cart_planning path_creation`
+`rosrun cart_simulator path_creation`
 
 The tool will popup with instructions for use in the terminal window. However a more in-depth explanation of the different modes/args are as follows:
 
@@ -73,13 +73,19 @@ Changing point mode, will override the currently selected point mode.
 
 4. **Remove, off by default**, toggled by pressing `r` will select the node nearest to the published point in RViz and remove said node.
 
-5. **Connect, off by default**, will connect two nodes. To do so switch into connect then in RViz publish a point for a first node then a second node.
+5. **Connect, off by default**, toggled by pressing `c` will connect two nodes. To do so switch into connect then in RViz publish a point for a first node then a second node.
 
-6. **Save graph**, To save the graph press G.
+6. **Line, off by default**, toggled by pressing `L` will create a line of nodes. To do so switch into line mode then in RViz publish a point for a first node the starting node, then a second node the ending node. The tool will create a line of points with points every amount of distance specified by the AUTO_POINT_GAP variable.
 
-**TODO Lane Modes**
+7. **Multi-Line, off by default**, toggled by pressing `m` will create a line of nodes like the line tool but the lines will chain together. This allows you to quickly create a road/lane. To do so switch into Multi-Line mode then in RViz publish a point for a first node the starting node, then a second node the ending node. The tool will create a line of points with points every amount of distance specified by the AUTO_POINT_GAP variable. However unlike the line mode you can now click a third point and a new line from the end of the first line to the third point will be created. You can do this as much as you'd like, however if you want to stop the connections of lines press `m` again to reset the state in the tool.
 
-**TODO tell Global_planner where the graph is at.**
+8. **Save graph**, To save the graph press G. This will be saved wherever directory the terminal running this node was in.
+
+# **5. Allowing the system to operate on the graph**
+1. In [cart_planning/launch/constants.launch](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/cart_planning/launch/constants.launch#L12) there is a parameter named graph_file, this should be changed to where the graph file is stored. 
+
+
+
 
 
 
