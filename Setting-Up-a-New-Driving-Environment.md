@@ -52,7 +52,10 @@ Once you're done recording it is safe to Ctrl+C the rosbag recording, the bag fi
     - if ndt mapping was used it will be stored in the ros folder under autoware
 You can now shutdown autoware
 
-# **4. Building a Path**
+# **4. Calibrating the GPS Utility for the New Map**
+**TODO**
+
+# **5. Building a Path**
 The map isn't enough to allow the cart to navigate, we need to translate the road network to a graph data structure. The global_planner node handles the graph data structure to determine a route to the destination. Fortunately a tool has been created to simplify the process, the path_creation node in the cart_planning package. This can be run doing:
 
 `rosrun cart_simulator path_creation`
@@ -81,7 +84,7 @@ Changing point mode, will override the currently selected point mode.
 
 8. **Save graph**, To save the graph press G. This will be saved wherever directory the terminal running this node was in.
 
-# **5. Allowing the system to operate on the graph**
+# **6. Allowing the System To Operate On the graph**
 1. In [cart_planning/launch/constants.launch](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/cart_planning/launch/constants.launch#L12) there is a parameter named graph_file, this should be changed to where the graph file is stored. 
 
 
