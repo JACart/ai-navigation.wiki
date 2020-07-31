@@ -53,7 +53,22 @@ Once you're done recording it is safe to Ctrl+C the rosbag recording, the bag fi
 You can now shutdown autoware
 
 # **4. Calibrating the GPS Utility for the New Map**
-**TODO**
+In order for someone to summon the cart we need to translate the GPS location sent to the robotics code and convert it into our local coordinate frame. To do so the gps_util must be supplied a few parameters, these parameters are found in cart_planning/launch/constants.launch
+
+Here is how you should modify the GPS Utility parameters:
+*  **anchor_local:** An [X, Y] tuple representing the origin of the map, this can be found in RViz using the publish tool.  A good rule of thumb is that the origin is where the cart model was when map recording started there. Typically for single map recordings this is [0, 0].
+*  **anchor_gps:** A [Latitude, Longitude] tuple representing where the **anchor_local** was but in GPS. To find this you should use Google Maps find where the origin of the pointcloud map is but in Google Maps. Right-Click and select "What's here?", a Latitude, Longitude coordinate should show somewhere (typically bottom screen). Enter this coordinate into the **anchor_gps** tuple parameter.
+
+*  **test_loc_local:** An [X, Y] tuple representing a test point, to calibrate we need to give the GPS Utility a test point. Find an object like the corner of a building, or a light post or something in RViz that is also easily identifiable in Google Maps. Use the Publish Point tool in RViz to figure out the X and Y to enter into the **test_loc_local** tuple parameter.
+* **test_loc_gps:** A [Latitude, Longitude] tuple representing the test point you identified earlier in RViz but on Google Maps latitude and longitude coordinates. 
+
+**Some things to be aware of:**
+
+Some inaccuracies should be expected to an extent, and inaccuracies would only increase the further the GPS request coming in is from the origin of the map.
+
+The more accurate you are in selecting your tuples, the better the translation.
+
+If you find some gross degree of inaccuracy adjusting the anchor_gps slightly to compensate may help.
 
 # **5. Building a Path**
 The map isn't enough to allow the cart to navigate, we need to translate the road network to a graph data structure. The global_planner node handles the graph data structure to determine a route to the destination. Fortunately a tool has been created to simplify the process, the path_creation node in the cart_planning package. This can be run doing:
