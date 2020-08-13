@@ -1,3 +1,10 @@
+# **Safety**
+**The cart while having been tested through a variety of conditions, and safety being well accounted for. There are some general rules the robotics monitor in the back of the cart should follow.**
+1.  **Eyes should always be scanning the surroundings as well as RViz to ensure that pathing is correct, and you should be looking ahead of the RViz path to ensure there are no potential issues.**
+2.  **If a problem or obstacle is found to be a potential hindrance, the person next to the keys and manual/autonomous switch should be ready to switch to manual mode or shut down the cart.**
+3.  **If the cart ever stops for any reason at all, whether its a temporary stop for an obstacle, or a permanent stop due to bad localization health, it should always be assumed the cart can continue operating at any time so long as the code is running.**
+4.  **Everyone in the cart should be ready to communicate any obstacle to each other, it should not be assumed a safety driver or operator is aware of everything at all times.**
+
 # Pre-Launch
 **This includes instructions for a total systems launch, not just the ROS components**
 
