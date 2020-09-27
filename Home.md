@@ -1,4 +1,3 @@
-
 # Autonomous-Navigation
 *Spring 2018: Zack Allen, Nicholas Weiland, Jordan Domsky, Alex Martin*
 
