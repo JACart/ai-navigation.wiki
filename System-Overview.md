@@ -41,5 +41,4 @@ There are many other packages involved in the cart code. However they are largel
 
 
 ## System Diagrams(Tentative)
-
- ![AIRoboticsDiagramDraft](uploads/3d3bbec7596a69b24a4a268d35b73820/AIRoboticsDiagramDraft.png)
+![High Level State Diagram](https://github.com/JACart/ai-navigation/blob/arc_collision_detection/pics/HighLevelState.png)
