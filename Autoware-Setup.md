@@ -60,5 +60,5 @@ If this causes issue, instead try:
     sudo apt-get update
     source /opt/ros/kinetic/setup.bash
     cd /autoware/ros
-    ./colcon_relase
+    ./colcon_release
 
