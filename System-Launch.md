@@ -11,32 +11,24 @@
 **1.** Turn on the power inverter. Small button on side. Press for one second.
 
 **2.** Ensure all devices are connected(**plug-in order does not matter**) including:
-   - Arduino (USB)
-   - Stereo Camera (USB)
-   - Frontal Camera (USB)
-   - 2D Lidar (USB)
-   - DAC for Microphone and Speaker (USB)
-   - Bose Soundlink (Bluetooth)
+   - USB Hub:
+       - Arduino (USB)
+       - Stereo Camera (USB)
+       - Frontal Camera (USB)
+       - DAC for Microphone and Speaker (USB)
+       - Bose Soundlink (USB)
+       - Touch Screen (USB)
    - 3D Lidar (Ethernet Cable) : Make sure power is plugged into the velodyne board, and the ethernet cable from the board to the laptop.
-- Connect to the 3D Lidar using the [velodyne_setup.sh](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/velodyne_setup.sh) file located in the ai-navigation root directory.
-   - Once that is a go, to confirm you are receiving points from the LiDAR enter `roslaunch velodyne_pointcloud VLP16_points.launch`, then in a separate terminal/tab do `rostopic echo /velodyne_points` you should see point data appear in the terminal.
-   - If no point data is showing or if the velodyne is getting timed out, go to your network settings and delete the wired profile, re-enable WI-FI then re-run the velodyne_setup script. If it continues to not work try a restart of the computer and running the script again.
-- Reconnect to the Wi-Fi
-    - This Wi-Fi network needs to be the same one as the networking team 
-- Connect the cart battery to the 5V regulator 
-- Connect the power cable, HDMI cable, and data cable for the touch to the interface display
-    - Turn the display on
-- Turn Raspberry Pi on
-    - If it doesnt turn on double check that it is connected to power
-- Plug keyboard and mouse into Raspberry Pi
-- Connect Raspberry Pi to Wi-Fi network
-- Start the user interface, follow the instructions below:
-    - Open the terminal on the Raspberry Pi
-    -  cd Desktop/cartui/cartui
-    - npx serve build 
-    - A localhost link will be provided, open that up
-    - Hit F11 to make it full screen
- 
+   - HDMI Cable: Touch Screen Monitor should come to life
+   - Laptop Power (if needed)
+
+- Navigate to the ~/catkan_ws/src/ai_navigation directory
+- Run ./run.sh and enter sudo password
+- Turn WiFi back on and connect to network
+- Migrate over to terminal session that gives warning "Port in Use. Would you like to choose a different port" and reply 'y'.
+- Check for autonomous modes on switches
+- 2D Pose in RViz
+- Navigate
 
 # General Launching
 If you simply want to run the cart in the real world, with no care for parameters. There is a bash file that exists for such purpose. This bash file can be found in the root directory of ai-navigation it is called "run.sh". Link to location: [Here](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/run.sh) You can disregard step 1 of the "Fine-tuned Parameter Launching" below and continue with step 2.
