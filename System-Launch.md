@@ -8,7 +8,7 @@
 # Pre-Launch
 **This includes instructions for a total systems launch, not just the ROS components**
 
-**1.** Turn on the power inverter.
+**1.** Turn on the power inverter. Small button on side. Press for one second.
 
 **2.** Ensure all devices are connected(**plug-in order does not matter**) including:
    - Arduino (USB)
