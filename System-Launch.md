@@ -21,20 +21,13 @@
    - 3D Lidar (Ethernet Cable) : Make sure power is plugged into the velodyne board, and the ethernet cable from the board to the laptop.
    - HDMI Cable: Touch Screen Monitor should come to life
    - Laptop Power (if needed)
-**3.**
-- Navigate to the ~/catkan_ws/src/ai_navigation directory
-**4.**
-- Run ./run.sh and enter sudo password
-**5.**
-- Turn WiFi back on and connect to network
-**6.**
-- Migrate over to terminal session that gives warning "Port in Use. Would you like to choose a different port" and reply 'y'.
-**7.**
-- Check for autonomous modes on switches
-**8.**
-- 2D Pose in RViz
-**9.**
-- Navigate
+**3.** Navigate to the ~/catkan_ws/src/ai_navigation directory
+**4.** Run ./run.sh and enter sudo password
+**5.** Turn WiFi back on and connect to network
+**6.** Migrate over to terminal session that gives warning "Port in Use. Would you like to choose a different port" and reply 'y'.
+**7.** Check for autonomous modes on switches
+**8.** 2D Pose in RViz
+**9.** Navigate
 
 # General Launching
 If you simply want to run the cart in the real world, with no care for parameters. There is a bash file that exists for such purpose. This bash file can be found in the root directory of ai-navigation it is called "run.sh". Link to location: [Here](https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation/blob/master/run.sh) You can disregard step 1 of the "Fine-tuned Parameter Launching" below and continue with step 2.
