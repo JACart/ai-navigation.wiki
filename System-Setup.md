@@ -34,8 +34,12 @@ There are several Python dependencies that need to be installed, a list of depen
 * **networkx** - Graph utility library used for self-driving maps.
 
 Command for installing all of these dependencies:
-
-`pip install bitstruct opencv-python numpy scikit-learn python-socketio pyaudio gTTs SpeechRecognition networkx `
+```
+sudo apt install portaudio19-dev
+pip install --user --upgrade pip
+pip install --user wheel
+pip install bitstruct opencv-contrib-python numpy scikit-learn python-socketio==4.3.0 pyaudio gTTs SpeechRecognition networkx
+```
 
 # 4. Autoware
 Autoware is an autonomous vehicle framework that provides autonomous driving functionality. It is used on this project purely for localization, and building pointcloud maps from bag files.
