@@ -36,6 +36,7 @@ There are several Python dependencies that need to be installed, a list of depen
 Command for installing all of these dependencies:
 ```
 sudo apt install portaudio19-dev
+sudo apt install python-pip
 pip install --user --upgrade pip
 pip install --user wheel
 pip install bitstruct opencv-contrib-python numpy scikit-learn python-socketio==4.3.0 pyaudio gTTs SpeechRecognition networkx
