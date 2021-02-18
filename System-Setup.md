@@ -11,7 +11,7 @@ Assuming you have a catkin workspace setup follow these instructions
 
 1. Open a terminal
 2. Change directory to `catkin_ws/src`
-3. Obtain the repository: `git clone https://git.cs.jmu.edu/av-xlabs-19/robotics/ai-navigation.git`
+3. Obtain the repository: `git clone https://github.com/JACart/ai-navigation.git`
 
 # 3. Dependencies
 There are several Python dependencies that need to be installed, a list of dependencies as well as the functionality the provide, and commands to install follows.
