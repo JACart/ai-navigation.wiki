@@ -5,6 +5,12 @@ If you are using a ROS machine/JMU machine, ROS Kinetic/Melodic may already be s
 
 [ROS Install/Setup](http://wiki.ros.org/melodic/Installation/Ubuntu)
 
+Make sure to replace `$(lsb_release -sc)` with bionic here:
+```bash
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+```
+
+
 
 # 2. Obtain the repository
 Assuming you have a catkin workspace setup follow these instructions
