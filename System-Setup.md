@@ -35,6 +35,7 @@ There are several Python dependencies that need to be installed, a list of depen
 
 Command for installing all of these dependencies:
 ```
+sudo apt install ros-melodic-video-stream-opencv python-tk
 sudo apt install portaudio19-dev
 sudo apt install python-pip
 pip install --user --upgrade pip
