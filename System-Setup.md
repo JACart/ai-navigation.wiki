@@ -10,9 +10,12 @@ Make sure to replace `$(lsb_release -sc)` with bionic here:
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 ```
 
+# 2. Autoware
+Autoware is an autonomous vehicle framework that provides autonomous driving functionality. It is used on this project purely for localization, and building pointcloud maps from bag files.
+Setup should be followed here: [Autoware Setup](Autoware-Setup)
 
 
-# 2. Obtain the repository
+# 3. Obtain the repository
 Assuming you have a catkin workspace setup follow these instructions
 
 1. Open a terminal
@@ -43,15 +46,11 @@ pip install --user wheel
 pip install bitstruct opencv-contrib-python numpy scikit-learn python-socketio==4.3.0 pyaudio gTTs SpeechRecognition networkx
 ```
 
-# 4. Autoware
-Autoware is an autonomous vehicle framework that provides autonomous driving functionality. It is used on this project purely for localization, and building pointcloud maps from bag files.
-Setup should be followed here: [Autoware Setup](Autoware-Setup)
-
-# 5. Speech Recognition
+# 4. Speech Recognition (Under development/Not used)
 The cart uses speech recognition to allow the passenger to interface with the vehicle through voice.
 Setup should be followed here: [Speech Recognition](Speech-Recognition)
 
-# 6. Pose Tracking
+# 5. Pose Tracking (Under development/Not used)
 The cart keeps track of its passenger to determine whether the passenger is in the cart or not, and safely if so.
 Setup should be followed here: [Pose Tracking](Pose-Tracking)
 
