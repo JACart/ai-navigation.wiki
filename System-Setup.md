@@ -46,11 +46,26 @@ pip install --user wheel
 pip install bitstruct opencv-contrib-python numpy scikit-learn python-socketio==4.3.0 pyaudio gTTs SpeechRecognition networkx
 ```
 
-# 4. Speech Recognition (Under development/Not used)
+# 4. Building and Setting up .bashrc
+
+Once the dependencies are installed, you should be able to build the `ai-navigation` packages:
+
+```
+cd ~/catkin_ws/
+catkin_make
+```
+
+Add the following lines to your `.bashrc` file:
+```
+source ~/autoware/ros/install/setup.bash
+source ~/catkin_ws/devel/setup.bash
+```
+
+# 5. Speech Recognition (Under development/Not used)
 The cart uses speech recognition to allow the passenger to interface with the vehicle through voice.
 Setup should be followed here: [Speech Recognition](Speech-Recognition)
 
-# 5. Pose Tracking (Under development/Not used)
+# 6. Pose Tracking (Under development/Not used)
 The cart keeps track of its passenger to determine whether the passenger is in the cart or not, and safely if so.
 Setup should be followed here: [Pose Tracking](Pose-Tracking)
 
