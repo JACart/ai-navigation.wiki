@@ -58,5 +58,5 @@ sudo apt install python-flask libgoogle-glog-dev ros-melodic-velodyne-descriptio
     cd autoware/ros
     ./colcon_release --continue-on-error
 
-The last time this was tried, two packages failed to build successfully.  Since we are only using a tiny percentage of the Autoware packages, this probably isn't a big deal.
+The last time this was tried, two packages failed to build successfully (`autoware_bag_tools` and `ymc`).  Since we are only using a tiny percentage of the Autoware packages, this probably isn't a big deal.
 
