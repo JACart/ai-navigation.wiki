@@ -14,14 +14,6 @@ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main
 Autoware is an autonomous vehicle framework that provides autonomous driving functionality. It is used on this project purely for localization, and building pointcloud maps from bag files.
 Setup should be followed here: [Autoware Setup](Autoware-Setup)
 
-
-# 3. Obtain the repository
-Assuming you have a catkin workspace setup follow these instructions
-
-1. Open a terminal
-2. Change directory to `catkin_ws/src`
-3. Obtain the repository: `git clone https://github.com/JACart/ai-navigation.git`
-
 # 3. Dependencies
 There are several Python dependencies that need to be installed, a list of dependencies as well as the functionality the provide, and commands to install follows.
 
@@ -45,6 +37,14 @@ pip install --user --upgrade pip
 pip install --user wheel
 pip install bitstruct opencv-contrib-python numpy scikit-learn python-socketio==4.3.0 pyaudio gTTs SpeechRecognition networkx
 ```
+
+# 4. Obtain the repository
+Assuming you have a catkin workspace setup follow these instructions
+
+1. Open a terminal
+2. Change directory to `catkin_ws/src`
+3. Obtain the repository: `git clone https://github.com/JACart/ai-navigation.git`
+
 
 # 4. Building and Setting up .bashrc
 
