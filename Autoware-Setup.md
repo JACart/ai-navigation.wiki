@@ -45,7 +45,7 @@ There are a few items that fail to install.  This catches some of those (it isn'
 sudo apt install ros-cmake-modules
 sudo apt install ros-melodic-grid-map
 sudo apt install libglew-dev
-sudo apt install python-flask libgoogle-glog-dev ros-melodic-velodyne-description ros-melodic-automotive-platform-msgs ros-melodic-velocity-controllers ros-melodic-pacmod-msgs ros-melodic-automotive-navigation-msgs ros-melodic-gscam
+sudo apt install python-flask libgoogle-glog-dev ros-melodic-velodyne-description ros-melodic-automotive-platform-msgs ros-melodic-velocity-controllers ros-melodic-pacmod-msgs ros-melodic-automotive-navigation-msgs ros-melodic-gscam ros-melodic-jsk-rviz-plugins
 
 ```
 
