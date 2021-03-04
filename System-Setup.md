@@ -12,7 +12,10 @@ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main
 
 # 2. Autoware
 Autoware is an autonomous vehicle framework that provides autonomous driving functionality. It is used on this project purely for localization, and building pointcloud maps from bag files.
-Setup should be followed here: [Autoware Setup](Autoware-Setup)
+Setup should be followed here: [Autoware Setup](https://github.com/Autoware-AI/autoware.ai/wiki/Source-Build)
+
+Note:
+* Follow instructions for Autoware Version 1.12.0, Ubuntu 18.04 / Melodic
 
 # 3. Dependencies
 There are several Python dependencies that need to be installed, a list of dependencies as well as the functionality the provide, and commands to install follows.
