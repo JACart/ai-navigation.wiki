@@ -1,4 +1,4 @@
-**This guide has yet to be tested on a clean laptop**
+**This guide has been tested on a clean laptop**
 
 # 1. ROS Setup
 If you are using a ROS machine/JMU machine, ROS Kinetic/Melodic may already be setup. However if that isn't the case, you will need to install it before moving forward:
@@ -74,7 +74,6 @@ echo "source ~/autoware.ai/install/setup.bash" >> ~/.bashrc
 Then
 ```
 source ~/.bashrc
-source /opt/ros/melodic/setup.bash
 ```
 
 # 6. Speech Recognition (Under development/Not used)
