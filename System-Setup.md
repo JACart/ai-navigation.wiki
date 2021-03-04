@@ -12,7 +12,9 @@ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main
 
 # 2. Autoware
 Autoware is an autonomous vehicle framework that provides autonomous driving functionality. It is used on this project purely for localization, and building pointcloud maps from bag files.
-Setup should be followed here: [Autoware Setup](https://github.com/Autoware-AI/autoware.ai/wiki/Source-Build)
+Setup should be followed here:
+
+[Autoware Setup](https://github.com/Autoware-AI/autoware.ai/wiki/Source-Build)
 
 Notes:
 * Follow instructions for Autoware Version 1.12.0, Ubuntu 18.04 / Melodic
@@ -62,10 +64,17 @@ cd ~/catkin_ws/
 catkin_make
 ```
 
-Add the following lines to your `.bashrc` file:
+Execute the following to add two lines to your `.bashrc` file:
 ```
-source ~/autoware/ros/install/setup.bash
-source ~/catkin_ws/devel/setup.bash
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+echo "source ~/autoware.ai/install/setup.bash" >> ~/.bashrc
+
+```
+
+Then
+```
+source ~/.bashrc
+source /opt/ros/melodic/setup.bash
 ```
 
 # 6. Speech Recognition (Under development/Not used)
