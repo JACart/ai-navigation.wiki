@@ -53,7 +53,7 @@ Assuming you have a catkin workspace setup follow these instructions
 3. Obtain the repository: `git clone https://github.com/JACart/ai-navigation.git`
 
 
-# 4. Building and Setting up .bashrc
+# 5. Building and Setting up .bashrc
 
 Once the dependencies are installed, you should be able to build the `ai-navigation` packages:
 
@@ -68,11 +68,11 @@ source ~/autoware/ros/install/setup.bash
 source ~/catkin_ws/devel/setup.bash
 ```
 
-# 5. Speech Recognition (Under development/Not used)
+# 6. Speech Recognition (Under development/Not used)
 The cart uses speech recognition to allow the passenger to interface with the vehicle through voice.
 Setup should be followed here: [Speech Recognition](Speech-Recognition)
 
-# 6. Pose Tracking (Under development/Not used)
+# 7. Pose Tracking (Under development/Not used)
 The cart keeps track of its passenger to determine whether the passenger is in the cart or not, and safely if so.
 Setup should be followed here: [Pose Tracking](Pose-Tracking)
 
