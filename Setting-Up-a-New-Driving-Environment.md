@@ -14,7 +14,7 @@ Once this is running ensure that LiDAR and IMU data are being output by doing:
 
 `rostopic echo /velodyne_points`
 
-`rostopic echo /imu_data/data_raw*`
+`rostopic echo /imu_data/data_raw`
 
 
 Once the bag starts recording you may drive, **careful to make sure you have plenty of free space (~20GB was used for mapping East Campus plus some of main campus)**.
