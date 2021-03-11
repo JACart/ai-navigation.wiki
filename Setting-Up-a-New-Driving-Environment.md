@@ -4,7 +4,7 @@
 **TODO**
 
 # **2. Collecting Data**
-The first step of setting up is collecting LiDAR and IMU data to build a map of the environment. Autoware is used to take this data form a Bag file and output a *.pcd file(pointcloud), which will act as your new map. To collect data, there is a mapping launch file which is located at **TODO**. Run the mapping launch file:
+The first step of setting up is collecting LiDAR and IMU data to build a map of the environment. Autoware is used to take this data form a Bag file and output a *.pcd file(pointcloud), which will act as your new map. To collect data, there is a mapping launch file which is located at 'ai-navigation/cart_control/launch/mapping.launch' Run the mapping launch file:
 
 `roslaunch cart_control mapping.launch NAMEARG`
 **- The only argument to this launch file is bagname and is the name of the bag file**
