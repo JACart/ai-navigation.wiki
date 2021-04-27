@@ -76,6 +76,11 @@ Then
 source ~/.bashrc
 ```
 
+Then add this line into the visudo
+```
+%sudo ALL=NOPASSWD: /home/jacart/catkin_ws/src/ai-navigation/run
+```
+
 # 6. Speech Recognition (Under development/Not used)
 The cart uses speech recognition to allow the passenger to interface with the vehicle through voice.
 Setup should be followed here: [Speech Recognition](Speech-Recognition)
