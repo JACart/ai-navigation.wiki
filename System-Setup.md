@@ -81,11 +81,38 @@ Then add this line into the visudo
 %sudo ALL=NOPASSWD: /home/jacart/catkin_ws/src/ai-navigation/run
 ```
 
-# 6. Speech Recognition (Under development/Not used)
+# 6. Setting up the UI Modules
+
+Install screen
+```
+sudo apt-get install screen
+```
+
+Run the command to install nvm
+```
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+```
+Once this is complete, restart the terminal session. Then run
+```
+nvm install 14.16.0
+```
+and
+```
+nvm use 14.16.0
+```
+
+Obtain the repositories: `git clone https://github.com/JACart/local-admin.git`, `git clone https://github.com/JACart/local-server.git`, `git clone https://github.com/JACart/cart-ui.git`
+
+Go into each directory and run the command `npm i`.
+
+Once complete, go into the local-admin directory and run `npm run linux-start`.  Press the "Config" button at the top. The default paths should be local-server: ../local-server; ui-server: ../cart-ui; run.sh: ../ai-navigation.  The default port for the local server is 8021, and the UI server is 3001.
+
+You should then be good to go.
+# 7. Speech Recognition (Under development/Not used)
 The cart uses speech recognition to allow the passenger to interface with the vehicle through voice.
 Setup should be followed here: [Speech Recognition](Speech-Recognition)
 
-# 7. Pose Tracking (Under development/Not used)
+# 8. Pose Tracking (Under development/Not used)
 The cart keeps track of its passenger to determine whether the passenger is in the cart or not, and safely if so.
 Setup should be followed here: [Pose Tracking](Pose-Tracking)
 
