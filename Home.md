@@ -7,7 +7,7 @@
 
 *Spring/Summer 2020: Tyree Mitchell, Maddie Brower, Joshua Griffin*
 
-*Spring 2022: Jacob Bringham, Jacob McClaskey, Matthew Dim, Amber Oliver, Matty Wolfson
+*Spring 2022: Jacob Bringham, Jacob McClaskey, Matthew Dim, Amber Oliver, Matty Wolfson*
 
 ## Contributions of each session
 The Spring 2018 course focused on building the foundation of the Autonomous Navigation code from the ground up. 
